@@ -1,7 +1,7 @@
 # PCA-EXP-6-MATRIX-TRANSPOSITION-USING-SHARED-MEMORY-AY-23-24
-<H1>kishoor I</H1>
-<H1>212225040190</H1>
-<H1>01-12-2026</H1>
+Name <H1>Kishoor I</H1>
+Reference no <H1>212225040190</H1>
+Date <H1>01-12-2026</H1>
 <h1> <align=center> MATRIX TRANSPOSITION USING SHARED MEMORY </h3>
   Implement Matrix transposition using GPU Shared memory.</h3>
 
